@@ -1,0 +1,1 @@
+In the same spirit of command line git, all operations on SEREBO are accessible via a common command line interface (CLI). 
