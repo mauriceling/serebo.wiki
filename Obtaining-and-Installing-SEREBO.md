@@ -8,5 +8,5 @@ There a two ways of obtaining a copy of SEREBO.
 
 [[SEREBO Notary]] is a little messier as it is a web service which runs on [Web2Py](http://www.web2py.com/) web application framework. Here are the steps:
 1. Download and install [Web2Py](http://www.web2py.com/init/default/download).
-2. Copy "serebo_notary" from SEREBO download to applications folder in Web2Py; i.e, /<web2py>/applications/serebo_notary
+2. Copy "serebo_notary" from SEREBO download to applications folder in Web2Py; i.e, /web2py/applications/serebo_notary
 3. Launch Web2Py application and SEREBO Notary will be alive.
