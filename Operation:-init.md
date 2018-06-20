@@ -6,7 +6,10 @@ where `[option]` can be
 
 * `bbpath`: (_Optional option_) Path to SEREBO black box. If not given, it is defaulted to 'serebo_blackbox\\blackbox.sdb'
 
-**For example:** `python serebo.py init --bbpath='serebo_blackbox\\blackbox.sdb'`
+**For example:** 
+```
+python serebo.py init --bbpath='serebo_blackbox\\blackbox.sdb'
+```
 
 **Working example:**
 ```
