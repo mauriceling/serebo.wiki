@@ -7,3 +7,6 @@ This is where I thought of the concept of a data recorder based on blockchain an
 ## Contents
 * [[SEREBO Black Box]]
 * [[SEREBO Notary]]
+
+## License
+SEREBO is licensed under [GNU General Public License version 3](https://github.com/mauriceling/serebo/blob/master/LICENSE) for non-commercial or academic use only. A separate license must be obtained for commercial, non-academic, or for-profit use.
