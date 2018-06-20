@@ -10,7 +10,15 @@ where `[option]` can be
 * notaryURL: (_Optional option_) URL for SEREBO Notary web service. If not given, defaulted to "https://mauricelab.pythonanywhere.com/serebo_notary/services/call/xmlrpc"
 * bbpath: (_Optional option_) Path to SEREBO black box. If not given, defaulted to 'serebo_blackbox\\blackbox.sdb'.
 
-**For example:** `python serebo.py register --alias="NotaryPythonAnywhere" --notaryURL="https://mauricelab.pythonanywhere.com/serebo_notary/services/call/xmlrpc" --owner="Maurice HT Ling" --email="mauriceling@acm.org" --bbpath='serebo_blackbox\\blackbox.sdb'python serebo.py init --bbpath='serebo_blackbox\\blackbox.sdb'`
+**For example:** 
+```
+python serebo.py register \
+--alias="NotaryPythonAnywhere" \
+--notaryURL="https://mauricelab.pythonanywhere.com/serebo_notary/services/call/xmlrpc" \
+--owner="Maurice HT Ling" \
+--email="mauriceling@acm.org" \
+--bbpath='serebo_blackbox\\blackbox.sdb'
+```
 
 **Working example:**
 ```
