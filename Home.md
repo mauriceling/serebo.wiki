@@ -32,10 +32,12 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
     1. [[Operation: sysdata]]: Print out data and test hashes of current platform
     1. [[Operation: sysrecord]]: Record data and test hashes of current platform into SEREBO Black Box
 1. [[SEREBO Notary Operations]]
+    1. [[Operation: changealias]]: Change alias for a specific SEREBO Notary registration
     1. [[Operation: notarizebb]]: Notarize SEREBO Black Box with SEREBO Notary
     1. [[Operation: notarizesn]]: Notarize SEREBO Notary
     1. [[Operation: notarycode]]: Generate a random string, and log this generation with SEREBO Notary and into SEREBO Black Box
     1. [[Operation: register]]: Register SEREBO Black Box with SEREBO Notary
+    1. [[Operation: viewreg]]: View current SEREBO Notary registrations for current SEREBO Black Box
 1. [[Audit Operations]]
     1. [[Operation: audit_blockchain]]: Check for accuracy in blockchain within SEREBO Black Box
     1. [[Operation: audit_count]]: Check for equal numbers of records in data log and blockchain in SEREBO Black Box
