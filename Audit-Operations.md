@@ -1,0 +1,1 @@
+These operations for auditing both local SEREBO Black Box(es), where internet connection is not required; or checking between local SEREBO Black Boxes and SEREBO Notary(ies), where internet connection is required.
