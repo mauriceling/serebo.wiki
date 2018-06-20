@@ -17,6 +17,8 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
 * [[SEREBO Command Line Interface]]
 * [[SEREBO Black Box Operations]]
 * [[SEREBO Notary Operations]]
+    * [[Operation: notarizebb]]
+    * [[Operation: register]]
 * [[Audit Operations]]
 
 ## License
