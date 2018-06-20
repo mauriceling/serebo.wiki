@@ -1,3 +1,4 @@
+These operations are for use with local SEREBO Black Box - no internet connection is required.
 * [[Operation: fhash]]: Generate and print out hash of a file
 * [[Operation: init]]: Initialize SEREBO Black Box
 * [[Operation: intext]]: Insert a text string into SEREBO Black Box
