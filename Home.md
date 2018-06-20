@@ -13,9 +13,9 @@ SEREBO Black Box aims to address this issue by using several approaches. Firstly
 SEREBO Black Box, in itself, is insufficiently secured from modifications by the fact that it is a standalone unit. An easy method to increase the level of security is to have SEREBO Black Boxes periodically notarized by one or more independent notary / notaries. SEREBO Notary is a web application built on [Web2Py](http://www.web2py.com/) framework and exposes a set of XMLRPC web services so as to provide an independent agent / platform as a notary service.  
 
 ## Contents
-* [[Obtaining and Installing SEREBO]]
-* [[SEREBO Command Line Interface]]
-* [[SEREBO Black Box Operations]]
+1. [[Obtaining and Installing SEREBO]]
+1. [[SEREBO Command Line Interface]]
+1. [[SEREBO Black Box Operations]]
     1. [[Operation: backup]]: Backup SEREBO Black Box
     1. [[Operation: dump]]: Dump out data (text backup) from SEREBO Black Box
     1. [[Operation: fhash]]: Generate and print out hash of a file
@@ -31,12 +31,12 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
     1. [[Operation: shash]]: Generate hash for a data string
     1. [[Operation: sysdata]]: Print out data and test hashes of current platform
     1. [[Operation: sysrecord]]: Record data and test hashes of current platform into SEREBO Black Box
-* [[SEREBO Notary Operations]]
+1. [[SEREBO Notary Operations]]
     1. [[Operation: notarizebb]]: Notarize SEREBO Black Box with SEREBO Notary
     1. [[Operation: notarizesn]]: Notarize SEREBO Notary
     1. [[Operation: notarycode]]: Generate a random string, and log this generation with SEREBO Notary and into SEREBO Black Box
     1. [[Operation: register]]: Register SEREBO Black Box with SEREBO Notary
-* [[Audit Operations]]
+1. [[Audit Operations]]
 
 ## License
 SEREBO is licensed under [GNU General Public License version 3](https://github.com/mauriceling/serebo/blob/master/LICENSE) for non-commercial or academic use only. A separate license must be obtained for commercial, non-academic, or for-profit use.
