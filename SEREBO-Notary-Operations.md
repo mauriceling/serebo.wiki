@@ -1,2 +1,2 @@
-* notarizebb
-* register
+* [[Operation: notarizebb]]
+* [[Operation: register]]
