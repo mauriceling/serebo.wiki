@@ -7,6 +7,7 @@ This is where I thought of the concept of a data recorder based on blockchain an
 ## Contents
 * [[SEREBO Black Box]]
 * [[SEREBO Notary]]
+* [[SEREBO Command Line Interface]]
 * [[Obtaining and Installing SEREBO]]
 
 ## License
