@@ -2,7 +2,7 @@
 
 **Solution:** What is there is a way for me to log my file into a system, on 15th May 2015, and this record (the log statement) is not editable? To ensure that this record is not editable, it can be put on a blockchain. One of the most useful features of a blockchain is resistance against modification of data. 
 
-This is where I thought of the concept of a data recorder based on blockchain and SEcured REcorder BOx (SEREBO) is borned. The term "secured" refers to security against amendments or modifications rather than security against data theft. SEREBO consists of two components for secured data logging - [[SEREBO Black Box]] and [[SEREBO Notary]].
+This is where I thought of the concept of a data recorder based on blockchain and **SEcured REcorder BOx (SEREBO)** is borned. The term "secured" refers to security against amendments or modifications rather than security against data theft. SEREBO consists of two components for secured data logging - [[SEREBO Black Box]] and [[SEREBO Notary]].
 
 ## Contents
 * [[SEREBO Black Box]]
