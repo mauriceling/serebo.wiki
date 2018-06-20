@@ -8,3 +8,4 @@ The CLI is serebo.py file and takes the general command format of
 * [[SEREBO Black Box Operations]]
 * [[SEREBO Notary Operations]]
 * [[Audit Operations]]
+where each operation has its own set of `<options>`.
