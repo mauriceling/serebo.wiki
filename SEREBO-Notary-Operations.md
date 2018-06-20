@@ -1,2 +1,2 @@
-* notarize
+* notarizebb
 * register
