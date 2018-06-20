@@ -10,7 +10,8 @@ where `[option]` can be
 
 **Working example:**
 ```
-D:\Dropbox\MyProjects\serebo>python serebo.py selfsign --bbpath='serebo_blackbox\\blackbox.sdb'
+D:\Dropbox\MyProjects\serebo>python serebo.py selfsign \
+--bbpath='serebo_blackbox\\blackbox.sdb'
 
 Self-Signing / Self-Notarization ...
 SEREBO Black Box: <serebo_blackbox.sereboDB.SereboDB object at 0x000001FA7724FC50>
