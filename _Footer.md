@@ -1,0 +1,1 @@
+Copyright (c) 2010-2018, [Maurice HT Ling](https://mauriceling.github.io).
