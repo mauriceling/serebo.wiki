@@ -15,9 +15,9 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
 ## Contents
 * [[Obtaining and Installing SEREBO]]
 * [[SEREBO Command Line Interface]]
-* SEREBO Black Box Operations
-* SEREBO Notary Operations
-* Audit Operations
+* [[SEREBO Black Box Operations]]
+* [[SEREBO Notary Operations]]
+* [[Audit Operations]]
 
 ## License
 SEREBO is licensed under [GNU General Public License version 3](https://github.com/mauriceling/serebo/blob/master/LICENSE) for non-commercial or academic use only. A separate license must be obtained for commercial, non-academic, or for-profit use.
