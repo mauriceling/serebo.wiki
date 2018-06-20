@@ -1,1 +1,1 @@
-In the same spirit of command line git, all operations on SEREBO are accessible via a common command line interface (CLI). 
+In the same spirit of command line git, all operations on SEREBO are accessible via a common command line interface (CLI). The CLI is implemented with the help of [Python Fire](https://github.com/google/python-fire) library; hence, only available for Python 3.
