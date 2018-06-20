@@ -4,11 +4,11 @@
 
 where `[option]` can be 
 
-* owner: Owner's or administrator's name.
-* email: Owner's or administrator's email.
-* alias: Alias for this SEREBO Notary.
-* notaryURL: (_Optional option_) URL for SEREBO Notary web service. If not given, defaulted to "https://mauricelab.pythonanywhere.com/serebo_notary/services/call/xmlrpc"
-* bbpath: (_Optional option_) Path to SEREBO black box. If not given, defaulted to 'serebo_blackbox\\blackbox.sdb'.
+* `owner`: Owner's or administrator's name.
+* `email`: Owner's or administrator's email.
+* `alias`: Alias for this SEREBO Notary.
+* `notaryURL`: (_Optional option_) URL for SEREBO Notary web service. If not given, defaulted to "https://mauricelab.pythonanywhere.com/serebo_notary/services/call/xmlrpc"
+* `bbpath`: (_Optional option_) Path to SEREBO black box. If not given, defaulted to 'serebo_blackbox\\blackbox.sdb'.
 
 **For example:** 
 ```
