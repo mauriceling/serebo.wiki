@@ -37,6 +37,12 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
     1. [[Operation: notarycode]]: Generate a random string, and log this generation with SEREBO Notary and into SEREBO Black Box
     1. [[Operation: register]]: Register SEREBO Black Box with SEREBO Notary
 1. [[Audit Operations]]
+    1. [[Operation: audit_blockchain]]: Check for accuracy in blockchain within SEREBO Black Box
+    1. [[Operation: audit_count]]: Check for equal numbers of records in data log and blockchain in SEREBO Black Box
+    1. [[Operation: audit_data_blockchain]]: Check for accuracy in data log and blockchain mapping in SEREBO Black Box
+    1. [[Operation: audit_datahash]]: Check for accuracy of hash generations in data log within SEREBO Black Box
+    1. [[Operation: audit_notarizebb]]: Check for SEREBO Black Box notarization records in SEREBO Notary
+    1. [[Operation: audit_register]]: Check for registration between SEREBO Black Box and SEREBO Notary
 
 ## License
 SEREBO is licensed under [GNU General Public License version 3](https://github.com/mauriceling/serebo/blob/master/LICENSE) for non-commercial or academic use only. A separate license must be obtained for commercial, non-academic, or for-profit use.
