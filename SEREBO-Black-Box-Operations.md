@@ -1,4 +1,5 @@
 These operations are for use with local SEREBO Black Box - no internet connection is required.
+1. [[Operation: Append]]: Append data from text backup into an existing SEREBO Black Box
 1. [[Operation: backup]]: Backup SEREBO Black Box
 1. [[Operation: dump]]: Dump out data (text backup) from SEREBO Black Box
 1. [[Operation: fhash]]: Generate and print out hash of a file
