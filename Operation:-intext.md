@@ -5,7 +5,7 @@
 where `[option]` can be 
 
 * `message`: Text string to be inserted.
-* 'description`: (_Optional option_) Explanation string for this entry event. If not given, defaulted to 'NA'.
+* `description`: (_Optional option_) Explanation string for this entry event. If not given, defaulted to 'NA'.
 * `bbpath`: (_Optional option_) Path to SEREBO black box. If not given, defaulted to 'serebo_blackbox\\blackbox.sdb'.
 
 **For example:** 
