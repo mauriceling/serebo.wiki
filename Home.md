@@ -28,7 +28,7 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
     1. [[Operation: searchdesc]]: Search SEREBO Black Box data log for a description
     1. [[Operation: searchfile]]: Search SEREBO Black Box data log for a file log
     1. [[Operation: selfsign]]: Self-sign (self notarization) SEREBO Black Box
-    1. [[Operation: shash]]: Generate hash for a data string
+    1. [[Operation: shash]]: Generate hash for a data string using SEREBO Black Box
     1. [[Operation: sysdata]]: Print out data and test hashes of current platform
     1. [[Operation: sysrecord]]: Record data and test hashes of current platform into SEREBO Black Box
 1. [[SEREBO Notary Operations]]
