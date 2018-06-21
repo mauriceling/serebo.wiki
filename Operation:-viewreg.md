@@ -13,7 +13,9 @@ python serebo.py viewreg --bbpath='serebo_blackbox\\blackbox.sdb'
 
 **Working example:**
 ```
-D:\Dropbox\MyProjects\serebo>python serebo.py viewreg --bbpath='serebo_blackbox\\blackbox.sdb'
+D:\Dropbox\MyProjects\serebo>python serebo.py viewreg \
+--bbpath='serebo_blackbox\\blackbox.sdb'
+
 Black Box Path: serebo_blackbox\blackbox.sdb
 
 Notary Registration(s) ...
