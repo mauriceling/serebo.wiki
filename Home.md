@@ -21,6 +21,7 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
     1. [[Operation: fhash]]: Generate and print out hash of a file
     1. [[Operation: init]]: Initialize SEREBO Black Box
     1. [[Operation: intext]]: Insert a text string into SEREBO Black Box
+    1. [[Operation: load]]: Load data from text backup into a new/clean SEREBO Black Box
     1. [[Operation: localcode]]: Generate a random string, and log this generation into SEREBO Black Box
     1. [[Operation: localdts]]: Get date time string
     1. [[Operation: logfile]]: Log a file into SEREBO Black Box
