@@ -1,4 +1,4 @@
-**Synopsis:** Dump out record hash from SEREBO Black Box - This operation does not insert any records into SEREBO Black Box.
+**Synopsis:** Dump out record hash from SEREBO Black Box into a file - This operation does not insert any records into SEREBO Black Box.
 
 **Usage:** `python serebo.py dumphash [option]`
 
