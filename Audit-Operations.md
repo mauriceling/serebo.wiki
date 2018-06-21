@@ -5,3 +5,5 @@ These operations for auditing both local SEREBO Black Box(es), where internet co
 1. [[Operation: audit_datahash]]: Check for accuracy of hash generations in data log within SEREBO Black Box
 1. [[Operation: audit_notarizebb]]: Check for SEREBO Black Box notarization records in SEREBO Notary
 1. [[Operation: audit_register]]: Check for registration between SEREBO Black Box and SEREBO Notary
+1. [[Operation: checkhash]]: Compare record hash from SEREBO Black Box with that in a file
+1. [[Operation: dumphash]]: Dump out record hash from SEREBO Black Box
