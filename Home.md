@@ -17,9 +17,7 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
 1. [[SEREBO Command Line Interface]]
 1. [[SEREBO Black Box Operations]]
     1. [[Operation: backup]]: Backup SEREBO Black Box
-    1. [[Operation: checkhash]]: Compare record hash from SEREBO Black Box with that in a file
     1. [[Operation: dump]]: Dump out data (text backup) from SEREBO Black Box
-    1. [[Operation: dumphash]]: Dump out record hash from SEREBO Black Box
     1. [[Operation: fhash]]: Generate and print out hash of a file
     1. [[Operation: init]]: Initialize SEREBO Black Box
     1. [[Operation: intext]]: Insert a text string into SEREBO Black Box
@@ -47,6 +45,8 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
     1. [[Operation: audit_datahash]]: Check for accuracy of hash generations in data log within SEREBO Black Box
     1. [[Operation: audit_notarizebb]]: Check for SEREBO Black Box notarization records in SEREBO Notary
     1. [[Operation: audit_register]]: Check for registration between SEREBO Black Box and SEREBO Notary
+    1. [[Operation: checkhash]]: Compare record hash from SEREBO Black Box with that in a file
+    1. [[Operation: dumphash]]: Dump out record hash from SEREBO Black Box
 
 ## License
 SEREBO is licensed under [GNU General Public License version 3](https://github.com/mauriceling/serebo/blob/master/LICENSE) for non-commercial or academic use only. A separate license must be obtained for commercial, non-academic, or for-profit use.
