@@ -17,7 +17,9 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
 1. [[SEREBO Command Line Interface]]
 1. [[SEREBO Black Box Operations]]
     1. [[Operation: backup]]: Backup SEREBO Black Box
+    1. [[Operation: checkhash]]: Compare record hash from SEREBO Black Box with that in a file
     1. [[Operation: dump]]: Dump out data (text backup) from SEREBO Black Box
+    1. [[Operation: dumphash]]: Dump out record hash from SEREBO Black Box
     1. [[Operation: fhash]]: Generate and print out hash of a file
     1. [[Operation: init]]: Initialize SEREBO Black Box
     1. [[Operation: intext]]: Insert a text string into SEREBO Black Box
