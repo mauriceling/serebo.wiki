@@ -41,7 +41,7 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
     1. [[Operation: register]]: Register SEREBO Black Box with SEREBO Notary
     1. [[Operation: viewreg]]: View current SEREBO Notary registrations for current SEREBO Black Box
 1. [[Audit Operations]]
-    1. [[Operation: audit_blockchainflow]]: 
+    1. [[Operation: audit_blockchainflow]]: Trace the decendency of blockchain records (also known as blocks) within SEREBO Black Box
     1. [[Operation: audit_blockchainhash]]: Check for accuracy in blockchain hash generation within SEREBO Black Box
     1. [[Operation: audit_count]]: Check for equal numbers of records in data log and blockchain in SEREBO Black Box
     1. [[Operation: audit_data_blockchain]]: Check for accuracy in data log and blockchain mapping in SEREBO Black Box
