@@ -9,6 +9,7 @@ These operations are for use with local SEREBO Black Box - no internet connectio
 1. [[Operation: localcode]]: Generate a random string, and log this generation into SEREBO Black Box
 1. [[Operation: localdts]]: Get date time string
 1. [[Operation: logfile]]: Log a file into SEREBO Black Box
+1. [[Operation: ntpsign]]: Self-sign (self notarization) SEREBO Black Box using NTP (Network Time Protocol) Server
 1. [[Operation: searchmsg]]: Search SEREBO Black Box data log for a message
 1. [[Operation: searchdesc]]: Search SEREBO Black Box data log for a description
 1. [[Operation: searchfile]]: Search SEREBO Black Box data log for a file log
