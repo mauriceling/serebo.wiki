@@ -1,5 +1,5 @@
 These operations for auditing both local SEREBO Black Box(es), where internet connection is not required; or checking between local SEREBO Black Boxes and SEREBO Notary(ies), where internet connection is required.
-1. [[Operation: audit_blockchainflow]]: Trace the decendency of blockchain records (also known as blocks) within SEREBO Black Box
+1. [[Operation: audit_blockchainflow]]: Trace the decendancy of blockchain records (also known as blocks) within SEREBO Black Box
 1. [[Operation: audit_blockchainhash]]: Check for accuracy in blockchain within SEREBO Black Box
 1. [[Operation: audit_count]]: Check for equal numbers of records in data log and blockchain in SEREBO Black Box
 1. [[Operation: audit_data_blockchain]]: Check for accuracy in data log and blockchain mapping in SEREBO Black Box
