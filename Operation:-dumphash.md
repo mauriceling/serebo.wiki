@@ -1,5 +1,7 @@
 **Synopsis:** Dump out record hash from SEREBO Black Box into a file - This operation does not insert any records into SEREBO Black Box.
 
+The dump file will be in the format of `record ID | date time stamp | hash`, one record per row.
+
 **Usage:** `python serebo.py dumphash [option]`
 
 where `[option]` can be 
