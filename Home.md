@@ -49,7 +49,7 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
     1. [[Operation: audit_register]]: Check for registration between SEREBO Black Box and SEREBO Notary
     1. [[Operation: checkhash]]: Compare record hash from SEREBO Black Box with that in a file
     1. [[Operation: dumphash]]: Dump out record hash from SEREBO Black Box into a file 
-1. [[Audit Procedure]]
+1. [[Audit Procedures]]
 
 ## License
 SEREBO is licensed under [GNU General Public License version 3](https://github.com/mauriceling/serebo/blob/master/LICENSE) for non-commercial or academic use only. A separate license must be obtained for commercial, non-academic, or for-profit use.
