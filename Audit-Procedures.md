@@ -7,9 +7,11 @@ This checks for accuracy within a given SEREBO Black Box. Although SEREBO Black 
 
 1. [[Operation: audit_datahash]] to check for consistency in the data log hash, given the data in other fields in Data Log table. When a log event is called to SEREBO Black Box, the logged data will be used to generate a corresponding data log hash and stored within the same record as the logged data. Hence, this step repeats the data log hash generation from the logged data and compares the newly generated data log hash with the stored data log hash in Data Log table. If the newly generated data log hash with the stored data log hash are different, the SEREBO Black Box in question is internally inconsistent; which can either suggests that a modification in the logged data has occurred or a corruption in SEREBO Black Box.
 
-1. [[Operation: audit_data_blockchain]] to check for consistency in data log hash (in Data Log table) with 
+1. [[Operation: audit_data_blockchain]] to check for consistency in data log hash (in Data Log table) with the data in Blockchain table. In a log event, the generated data log hash (generated from the logged data) is recorded as data in Blockchain table. Hence, both tables should record the same data log hash. If different data log hashes are recorded in both Data Log table and Blockchain table, the SEREBO Black Box in question is internally inconsistent.
 
-1. [[Operation: audit_blockchain]]
+1. [[Operation: audit_blockchainflow]] Blockchain table consists of seven crucial fields - (1) current date time stamp, which records the date time of log event; (2) random string generated for current event; (3) current hash; (4) date time stamp of the latest pre-existing event, which is the parent date time stamp; (5) parent random string; (6) parent hash; and (7) data, which is the data log hash.
+
+1. [[Operation: audit_blockchainhash]] to check for internal consistency in Blockchain table. The current hash is generated from four items - (a) parent date time stamp, (b) parent random string, (c) parent hash, and (d) data. Hence, if the hash generated from the four items (parent date time stamp, parent random string, parent hash, and data) differs from the recorded hash, the SEREBO Black Box in question is internally inconsistent.
 
 ### Procedure 2: External / Internal Hash Audit
 
