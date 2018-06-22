@@ -56,4 +56,4 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
 ## License
 SEREBO is licensed under [GNU General Public License version 3](https://github.com/mauriceling/serebo/blob/master/LICENSE) for non-commercial or academic use only. A separate license must be obtained for commercial, non-academic, or for-profit use.
 
-SEREBO uses NTP library by Charles-Francois Natali, and is under MIT License which is [compatible](http://www.gnu.org/licenses/license-list.html) with GNU General Public License version 3, to query NTP servers.
+SEREBO uses [NTP library](https://pypi.org/project/ntplib/) by Charles-Francois Natali, and is under MIT License which is [compatible](http://www.gnu.org/licenses/license-list.html) with GNU General Public License version 3, to query NTP servers.
