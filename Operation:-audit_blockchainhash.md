@@ -1,6 +1,6 @@
-**Synopsis:**  Check for accuracy in blockchain within SEREBO Black Box - This operation does not insert any records into SEREBO Black Box.
+**Synopsis:** Check for accuracy in blockchain hash generation within SEREBO Black Box - This operation does not insert any records into SEREBO Black Box.
 
-**Usage:** `python serebo.py audit_blockchain [option]`
+**Usage:** `python serebo.py audit_blockchainhash [option]`
 
 where `[option]` can be 
 
@@ -8,13 +8,13 @@ where `[option]` can be
 
 **For example:** 
 ```
-python serebo.py audit_blockchain \
+python serebo.py audit_blockchainhash \
 --bbpath='serebo_blackbox\\blackbox.sdb'
 ```
 
 **Working example:**
 ```
-D:\Dropbox\MyProjects\serebo>python serebo.py audit_blockchain --bbpath='serebo_blackbox\\blackbox.sdb'
+D:\Dropbox\MyProjects\serebo>python serebo.py audit_blockchainhash --bbpath='serebo_blackbox\\blackbox.sdb'
 
 Audit SEREBO Black Box Blockchain Records ...
 
