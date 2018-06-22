@@ -14,6 +14,11 @@ This checks for accuracy within a given SEREBO Black Box. Although SEREBO Black 
 1. [[Operation: audit_blockchainhash]] to check for internal consistency in Blockchain table. The current hash is generated from four items - (a) parent date time stamp, (b) parent random string, (c) parent hash, and (d) data. Hence, if the hash generated from the four items (parent date time stamp, parent random string, parent hash, and data) differs from the recorded hash, the SEREBO Black Box in question is internally inconsistent.
 
 ### Procedure 2: External / Internal Hash Audit
+This procedure checks an exported data log hash, from Data Log table into a file, against the data log hash within a SEREBO Black Box. Procedurally, [[Operation: dumphash]] exported data log hash, from Data Log table into a file (known as hash file) with the following format: `record ID | date time stamp | hash`. [[Operation: checkhash]] can then be used to check the data log hashes in SEREBO Black Box against a previously generated hash file.
+
+Since hash file only contains the date time stamp and the corresponding record hash rather than the actual logged data, generating hash file does not compromise data confidentiality as it is practically near impossible (takes far too long with current computing system) to reverse hash. Hence, it is possible to put the hash file in a public code repository or code versioning system; such as [GitHub](https://github.com), [GitLab](https://about.gitlab.com/), [SourceForge](https://sourceforge.net/), or [BitBucket](https://bitbucket.org/); where versioning can be used to verify and date the earliest presence of a log event.
+
+Therefore, external / internal hash audit is a substantially stronger version of [[Operation: audit_datahash]].
 
 ### Procedure 3: Notary Audit
 
