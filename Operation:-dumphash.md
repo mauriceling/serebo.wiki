@@ -6,7 +6,7 @@ The dump file will be in the format of `record ID | date time stamp | hash`, one
 
 where `[option]` can be 
 
-* `outputf`: (_Optional option_) Output file path. If not given, defaulted to 'sereboBB_hash'
+* `outputf`: Output file path. If not given, defaulted to 'sereboBB_hash'
 * `bbpath`: (_Optional option_) Path to SEREBO black box. If not given, defaulted to 'serebo_blackbox\\blackbox.sdb'.
 
 **For example:** 
