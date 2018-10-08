@@ -38,6 +38,7 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
     1. [[Operation: changealias]]: Change alias for a specific SEREBO Notary registration
     1. [[Operation: notarizebb]]: Notarize SEREBO Black Box with SEREBO Notary
     1. [[Operation: register]]: Register SEREBO Black Box with SEREBO Notary
+    1. [[Operation: viewsnnote]]: View notarization(s) by SEREBO Notary(ies) for current SEREBO Black Box
     1. [[Operation: viewreg]]: View current SEREBO Notary registrations for current SEREBO Black Box
 1. [[Audit Operations]]
     1. [[Operation: audit_blockchainflow]]: Trace the decendency of blockchain records (also known as blocks) within SEREBO Black Box
