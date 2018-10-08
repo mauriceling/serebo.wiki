@@ -2,4 +2,5 @@ These operations are for use with SEREBO Notary services - internet connection i
 1. [[Operation: changealias]]: Change alias for a specific SEREBO Notary registration
 1. [[Operation: notarizebb]]: Notarize SEREBO Black Box with SEREBO Notary
 1. [[Operation: register]]: Register SEREBO Black Box with SEREBO Notary
+1. [[Operation: viewsnnote]]: View notarization(s) by SEREBO Notary(ies) for current SEREBO Black Box
 1. [[Operation: viewreg]]: View current SEREBO Notary registrations for current SEREBO Black Box
