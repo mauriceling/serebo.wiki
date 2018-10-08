@@ -18,4 +18,3 @@ These operations are for use with local SEREBO Black Box - no internet connectio
 1. [[Operation: sysdata]]: Print out data and test hashes of current platform
 1. [[Operation: sysrecord]]: Record data and test hashes of current platform into SEREBO Black Box
 1. [[Operation: viewselfnote]]: View self-notarization(s) for current SEREBO Black Box
-1. [[Operation: viewsnnote]]: View notarization(s) by SEREBO Notary(ies) for current SEREBO Black Box
