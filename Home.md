@@ -14,6 +14,7 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
 
 ## Contents
 1. [[Obtaining and Installing SEREBO]]
+1. [[How to Cite SEREBO]]
 1. [[SEREBO Command Line Interface]]
 1. [[SEREBO Black Box Operations]]
     1. [[Operation: append]]: Append data from text backup into an existing SEREBO Black Box
@@ -53,10 +54,6 @@ SEREBO Black Box, in itself, is insufficiently secured from modifications by the
     1. [[Operation: checkhash]]: Compare record hash from SEREBO Black Box with that in a file
     1. [[Operation: dumphash]]: Dump out record hash from SEREBO Black Box into a file 
 1. [[Audit Procedures]]
-
-## How to Cite SEREBO
-If you used SEREBO, please cite the following source(s):
-* Ling, MHT. 2018. [SEcured REcorder BOx (SEREBO) Based on Blockchain Technology for Immutable Data Management and Notarization.](https://github.com/mauriceling/mauriceling.github.io/wiki/SEcured-REcorder-BOx-%28SEREBO%29-Based-on-Blockchain-Technology-for-Immutable-Data-Management-and-Notarization.) MOJ Proteomics & Bioinformatics 7(6):169‒174.
 
 ## License
 SEREBO is licensed under [GNU General Public License version 3](https://github.com/mauriceling/serebo/blob/master/LICENSE) for non-commercial or academic use only. A separate license must be obtained for commercial, non-academic, or for-profit use.
