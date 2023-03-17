@@ -10,10 +10,7 @@ where `[option]` can be
 
 **For example:** 
 ```
-python serebo.py logfile \
---filepath=doxygen_serebo  \
---description="Doxygen file for SEREBO"
---bbpath='serebo_blackbox\\blackbox.sdb'
+python serebo.py logfile --filepath=doxygen_serebo  --description="Doxygen file for SEREBO" --bbpath="serebo_blackbox\\blackbox.sdb"
 ```
 
 **Working example:**
