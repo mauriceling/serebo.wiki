@@ -10,16 +10,12 @@ where `[option]` can be
 
 **For example:** 
 ```
-python serebo.py localcode \
---length=10 --description="Notarizing certificate ABC123" \
---bbpath='serebo_blackbox\\blackbox.sdb'
+python serebo.py localcode --length=10 --description="Notarizing certificate ABC123" --bbpath="serebo_blackbox\\blackbox.sdb"
 ```
 
 **Working example:**
 ```
-D:\Dropbox\MyProjects\serebo>python serebo.py localcode \
---length=10 --description="Notarizing certificate ABC123" \
---bbpath='serebo_blackbox\\blackbox.sdb'
+D:\Dropbox\MyProjects\serebo>python serebo.py localcode --length=10 --description="Notarizing certificate ABC123" --bbpath="serebo_blackbox\\blackbox.sdb"
 
 Generate Random String (Local) ...
 SEREBO Black Box: <serebo_blackbox.sereboDB.SereboDB object at 0x0000027D84E2D0B8>
