@@ -5,19 +5,17 @@
 
 where `[option]` can be 
 
-* `hashfile`: File path to hash file.
+* `filepaTH`: File path to hash file.
 * `bbpath`: (_Optional option_) Path to SEREBO black box. If not given, defaulted to 'serebo_blackbox\\blackbox.sdb'.
 
 **For example:** 
 ```
-python serebo.py checkhash \
---hashfile=sereboBB_hash \
---bbpath='serebo_blackbox\\blackbox.sdb'
+python serebo.py checkhash --filepath=sereboBB_hash --bbpath="serebo_blackbox\\blackbox.sdb"
 ```
 
 **Working example:**
 ```
-D:\Dropbox\MyProjects\serebo>python serebo.py checkhash --hashfile=sereboBB_hash --bbpath='serebo_blackbox\\blackbox.sdb'
+D:\Dropbox\MyProjects\serebo>python serebo.py checkhash --filepath=sereboBB_hash --bbpath="serebo_blackbox\\blackbox.sdb"
 
 Compare record hash from SEREBO Black Box with that in a hash file...
 
