@@ -5,22 +5,17 @@
 where `[option]` can be 
 
 * `dumpfolder`: (_Optional option_) Folder to save dump files.If not given, defaulted to '.' (current working directory).
-* `fileprefix`: (_Optional option_) Prefix for individual dump files. If not given, defaulted to 'dumpBB'.
+* `prefix`: (_Optional option_) Prefix for individual dump files. If not given, defaulted to 'dumpBB'.
 * `bbpath`: (_Optional option_) Path to SEREBO black box. If not given, defaulted to 'serebo_blackbox\\blackbox.sdb'.
 
 **For example:** 
 ```
-python serebo.py dump \
---dumpfolder='.' \
---fileprefix='dumpBB' \
---bbpath='serebo_blackbox\\blackbox.sdb'
+python serebo.py dump --dumpfolder="." --prefix="dumpBB" --bbpath="serebo_blackbox\\blackbox.sdb"
 ```
 
 **Working example:**
 ```
-D:\Dropbox\MyProjects\serebo>python serebo.py dump \
---dumpfolder='.' --fileprefix='dumpBB' \
---bbpath='serebo_blackbox\\blackbox.sdb'
+D:\Dropbox\MyProjects\serebo>python serebo.py dump --dumpfolder="." --prefix="dumpBB" --bbpath="serebo_blackbox\\blackbox.sdb"
 
 Dump out data (text backup) from SEREBO Black Box ...
 
