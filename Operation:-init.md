@@ -8,7 +8,7 @@ where `[option]` can be
 
 **For example:** 
 ```
-python serebo.py init --bbpath='serebo_blackbox\\blackbox.sdb'
+python serebo.py init --bbpath="serebo_blackbox\\blackbox.sdb"
 ```
 
 **Working example:**
