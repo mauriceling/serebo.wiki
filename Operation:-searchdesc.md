@@ -4,20 +4,18 @@
 
 where `[option]` can be 
 
-* `term`: Case sensitive search term.
+* `message`: Case sensitive search term.
 * `mode`: (_Optional option_) Mode of search. Allowable modes are 'like' and 'exact'. If mode is 'like', wildcards such as '_' (matches any single character) and '%' (matches any number of characters). If not given, defaulted to 'like'.
 * `bbpath`: (_Optional option_) Path to SEREBO black box. If not given, defaulted to 'serebo_blackbox\\blackbox.sdb'.
 
 **For example:** 
 ```
-python serebo.py searchdesc \
---mode='like' --term="%NA%" \
---bbpath='serebo_blackbox\\blackbox.sdb'
+python serebo.py searchdesc --mode="like" --message="%Not%" --bbpath="serebo_blackbox\\blackbox.sdb"
 ```
 
 **Working example:**
 ```
-D:\Dropbox\MyProjects\serebo>python serebo.py searchdesc --mode='like' --term="%NA%" --bbpath='serebo_blackbox\\blackbox.sdb'
+D:\Dropbox\MyProjects\serebo>python serebo.py searchdesc --mode="like" --message="%Not%" --bbpath="serebo_blackbox\\blackbox.sdb"
 
 Search Result (Search by Description) ...
 
