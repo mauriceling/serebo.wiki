@@ -4,21 +4,17 @@
 
 where `[option]` can be 
 
-* `dstring`: String to generate hash.
+* `message`: String to generate hash.
 * `bbpath`: (_Optional option_) Path to SEREBO black box. If not given, defaulted to 'serebo_blackbox\\blackbox.sdb'.
 
 **For example:** 
 ```
-python serebo.py shash \
---dstring="SEREBO is hosted at https://github.com/mauriceling/serebo" \
---bbpath='serebo_blackbox\\blackbox.sdb'
+python serebo.py shash --message="SEREBO is hosted at https://github.com/mauriceling/serebo" --bbpath="serebo_blackbox\\blackbox.sdb"
 ```
 
 **Working example:**
 ```
-D:\Dropbox\MyProjects\serebo>python serebo.py shash \
---dstring="SEREBO is hosted at https://github.com/mauriceling/serebo" \
---bbpath='serebo_blackbox\\blackbox.sdb'
+D:\Dropbox\MyProjects\serebo>python serebo.py shash --message="SEREBO is hosted at https://github.com/mauriceling/serebo" --bbpath="serebo_blackbox\\blackbox.sdb"
 
 SEREBO Black Box: <serebo_blackbox.sereboDB.SereboDB object at 0x000001D2EF56C160>
 Black Box Path:   D:\Dropbox\MyProjects\serebo\serebo_blackbox\blackbox.sdb
