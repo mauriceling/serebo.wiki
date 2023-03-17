@@ -4,11 +4,11 @@
 
 where `[option]` can be 
 
-* `bbpath`: (_Optional option_) Path to SEREBO black box. If not given, defaulted to 'serebo_blackbox\\blackbox.sdb'.
+* `bbpath`: (_Optional option_) Path to SEREBO black box. If not given, defaulted to "serebo_blackbox\\blackbox.sdb".
 
 **For example:** 
 ```
-python serebo.py localdts --bbpath='serebo_blackbox\\blackbox.sdb'
+python serebo.py localdts --bbpath="serebo_blackbox\\blackbox.sdb"
 ```
 
 **Working example:**
