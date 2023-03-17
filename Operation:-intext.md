@@ -10,18 +10,12 @@ where `[option]` can be
 
 **For example:** 
 ```
-python serebo.py intext \
---message="This is a text message for insertion" \
---description="Texting 1" \
---bbpath='serebo_blackbox\\blackbox.sdb'
+python serebo.py intext --message="This is a text message for insertion" --description="Texting 1" --bbpath="serebo_blackbox\\blackbox.sdb"
 ```
 
 **Working example:**
 ```
-D:\Dropbox\MyProjects\serebo>python serebo.py intext \
---message="This is a text message for insertion" \
---description="Texting 1" \
---bbpath='serebo_blackbox\\blackbox.sdb'
+D:\Dropbox\MyProjects\serebo>python serebo.py intext --message="This is a text message for insertion" --description="Texting 1" --bbpath="serebo_blackbox\\blackbox.sdb"
 
 Insert Text Status ...
 SEREBO Black Box: <serebo_blackbox.sereboDB.SereboDB object at 0x000001443142E160>
