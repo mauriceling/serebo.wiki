@@ -4,18 +4,17 @@
 
 where `[option]` can be 
 
-* `fileapth`: Path of file to search in SEREBO black box.
+* `filepath`: Path of file to search in SEREBO black box.
 * `bbpath`: (_Optional option_) Path to SEREBO black box. If not given, defaulted to 'serebo_blackbox\\blackbox.sdb'.
 
 **For example:** 
 ```
-python serebo.py searchfile --filepath=doxygen_serebo \
---bbpath='serebo_blackbox\\blackbox.sdb'
+python serebo.py searchfile --filepath=doxygen_serebo --bbpath="serebo_blackbox\\blackbox.sdb"
 ```
 
 **Working example:**
 ```
-D:\Dropbox\MyProjects\serebo>python serebo.py searchfile --filepath=doxygen_serebo --bbpath='serebo_blackbox\\blackbox.sdb'
+D:\Dropbox\MyProjects\serebo>python serebo.py searchfile --filepath=doxygen_serebo --bbpath="serebo_blackbox\\blackbox.sdb"
 
 Search Result (Search by File) ...
 
